@@ -1,0 +1,190 @@
+.certifications {
+  padding: 5rem 2rem;
+  margin-top: 4rem;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.cert-card {
+  padding: 2rem;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  border: 1px solid rgba(0, 212, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.cert-card:hover {
+  border-color: rgba(0, 212, 255, 0.3);
+  box-shadow: 0 15px 40px rgba(0, 212, 255, 0.15);
+}
+
+.cert-icon {
+  font-size: 2.5rem;
+  color: #00d4ff;
+}
+
+.cert-content h3 {
+  font-size: 1.2rem;
+  color: #e0e0e0;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.cert-issuer {
+  color: #00d4ff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.cert-date {
+  color: #a0a0a0;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.cert-credential {
+  background: rgba(0, 212, 255, 0.05);
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 3px solid #00d4ff;
+}
+
+.credential-label {
+  display: block;
+  color: #00d4ff;
+  font-weight: 600;
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+code {
+  color: #a0a0a0;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.85rem;
+  word-break: break-all;
+}
+
+.cert-link {
+  display: inline-block;
+  color: #00d4ff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
+}
+
+.cert-link:hover {
+  background: rgba(0, 212, 255, 0.1);
+  border-color: #00d4ff;
+  box-shadow: 0 4px 12px rgba(0, 212, 255, 0.2);
+}
+
+/* Additional Courses */
+.additional-courses {
+  margin-top: 4rem;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 2rem;
+  border-radius: 15px;
+  border: 1px solid rgba(0, 212, 255, 0.1);
+}
+
+.additional-courses h3 {
+  font-size: 1.3rem;
+  color: #00d4ff;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.courses-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.course-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem;
+  background: rgba(0, 212, 255, 0.05);
+  border-radius: 10px;
+  border: 1px solid rgba(0, 212, 255, 0.2);
+}
+
+.course-status {
+  font-weight: 600;
+  color: #00d4ff;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.course-name {
+  color: #a0a0a0;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .certifications {
+    padding: 3rem 1rem;
+  }
+
+  .certifications-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .cert-card {
+    padding: 1.5rem;
+  }
+
+  .additional-courses {
+    padding: 1.5rem;
+  }
+
+  .courses-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .certifications {
+    padding: 2rem 0.5rem;
+  }
+
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cert-card {
+    padding: 1.2rem;
+  }
+
+  .cert-content h3 {
+    font-size: 1rem;
+  }
+
+  .cert-icon {
+    font-size: 2rem;
+  }
+
+  .additional-courses {
+    padding: 1.2rem;
+  }
+
+  .course-item {
+    flex-direction: column;
+    text-align: center;
+  }
+}
